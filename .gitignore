@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model files (too large for GitHub)
+models/*.keras
+models/*.h5
+models/*.pb
+models/*.pth
+models/*.pt
+models/*.ckpt
+models/checkpoint/
+
+# Keep models directory but not its contents
+!models/.gitkeep
+
+# Dataset (too large for GitHub - 3000+ images)
+data/dataset/
+data/raw/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Keep data structure
+!data/.gitkeep
+!data/dataset/.gitkeep
+!data/raw/.gitkeep
+
+# Logs and temporary files
+logs/
+!logs/.gitkeep
+*.log
+*.tmp
+*.bak
+
+# TensorFlow
+*.tfrecord
+*.pb
+
+# System Files
+Thumbs.db
+.DS_Store
+
+# Personal/Internal files (not for public repo)
+PRE_GITHUB_CHECKLIST.md
+PROJECT_ASSESSMENT.md
+CLEANUP_INSTRUCTIONS.md
+READY_TO_UPLOAD.md
+UPLOAD_NOW.md
+test_model.py
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.local
